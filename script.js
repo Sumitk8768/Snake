@@ -124,7 +124,7 @@ reStartButton.addEventListener('click',reStartGame);
 
 function reStartGame(){
     clearInterval(intervalId)
-    
+    clearInterval(timerInterval)
      blocks[`${food.x} - ${food.y}`].classList.remove("food")
      snake.forEach(segment => {
         blocks[`${segment.x} - ${segment.y}`].classList.remove("fill")
@@ -157,4 +157,5 @@ addEventListener('keydown', (event) => {
     else if (event.key === 'ArrowLeft') {
         direction = 'left'
     }
+
 })
